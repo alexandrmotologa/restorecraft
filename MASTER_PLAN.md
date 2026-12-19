@@ -100,7 +100,7 @@ Organizations often assume that scheduled database dumps (`pg_dump`, `mysqldump`
 ## 4. Repository and Directory Structure
 
 ```
-B:\workgit\restorecraft\
+restorecraft/
 ├── cmd\
 │   └── restorecraft\
 │       └── main.go                     # CLI entrypoint (serve, drill, verify-cert, fixtures)
